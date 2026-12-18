@@ -1,0 +1,22 @@
+# Ingress routing "/" to the frontend service on port 80.
+# Fallback if Minikube ingress addon is not enabled:
+#   kubectl port-forward svc/frontend 8081:80 -n food-ordering
+#   or: minikube service frontend -n food-ordering
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: food-ingress
+  namespace: food-ordering
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  number: 80

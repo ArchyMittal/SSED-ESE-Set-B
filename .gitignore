@@ -1,0 +1,20 @@
+# Maven / Backend build outputs
+backend/target/
+
+# Angular / Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Local environment & secret files
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
