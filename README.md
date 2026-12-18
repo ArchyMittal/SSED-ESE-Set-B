@@ -40,7 +40,7 @@ The Campus Eats Online Food Ordering System runs across two namespaces on Miniku
 - `k8s/00-namespace.yaml` .. `k8s/07-ingress.yaml` - Kubernetes manifests for `food-ordering`
 - `prometheus/prometheus.yml`, `k8s/monitoring/prometheus.yaml` - Prometheus scrape config and Kubernetes deployment
 - `grafana/food-ordering-dashboard.json`, `grafana/alerting-rules.yaml`, `k8s/monitoring/grafana.yaml` - Grafana dashboard export, alert rule provisioning, and Kubernetes deployment
-- `evidence/` - Submission evidence folders (`q1-docker`, `q1-kubernetes`, `q2-monitoring`) and [PR_DESCRIPTION.md](evidence/PR_DESCRIPTION.md)
+- `PR_DESCRIPTION.md` - Pull request title, deployment summary, and verification checklist
 
 ---
 
@@ -162,15 +162,17 @@ Alternative on Minikube: `minikube service frontend -n food-ordering`, `minikube
 
 ---
 
-## 8. Screenshot Checklist (`evidence/`)
+## 8. Evidence & Screenshot Checklist (Word Evidence Submission)
 
-- **`evidence/q1-docker/`**
-  - `docker build`, `docker images`, and `docker push` output / Docker Hub tags
-- **`evidence/q1-kubernetes/`**
+All deployment and monitoring screenshots are compiled in the Word evidence document submitted on Moodle (`Archy_Mittal_AIML_SSED_ESE_Screenshots.pdf`):
+
+- **Q1 - Docker**
+  - `docker build`, `docker images`, and `docker push` output / Docker Hub tags (`food-backend:1.0.0`, `food-frontend:1.0.1`)
+- **Q1 - Kubernetes**
   - `kubectl get ns,pods,svc,pvc,ingress -n food-ordering`
   - Browser view of Campus Eats menu and order confirmation (`POST /api/orders`)
   - MySQL PVC persistence check before and after `kubectl rollout restart deployment/mysql`
-- **`evidence/q2-monitoring/`**
+- **Q2 - Monitoring & Alerting**
   - `/actuator/prometheus` output
   - Prometheus Targets page showing `food-ordering-spring` UP
   - Prometheus Graph outputs for all 3 PromQL queries

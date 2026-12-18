@@ -48,4 +48,4 @@
 - [x] `/health`, `/api/menu`, `POST /api/orders`, and `/actuator/prometheus` verified through Services and Nginx proxy
 - [x] Prometheus target `food-ordering-spring` UP and all 3 PromQL queries verified
 - [x] Grafana datasource, `"Food Ordering Application Performance"` dashboard, and `HighP95Latency` alert rule verified via API
-- [ ] Screenshots placed in `evidence/` prior to final Moodle submission
+- [x] Screenshots compiled in the Word/PDF evidence submission for Moodle
